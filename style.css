@@ -1,0 +1,357 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f4f9f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: white;
+  padding: 30px 10px;
+}
+.logo-img{
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px auto;
+    border-radius: 50%;
+}
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+header p {
+  font-size: 1.2rem;
+}
+
+/* Navigation styling */
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 10px;
+}
+.main-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+.main-nav a:hover {
+  background-color: #e0e0e0;
+}
+
+
+/* History Highlight Section with Background */
+.history-highlight {
+  background-image: url(pic/solsona.jfif);
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  position: relative;
+  color: white;
+  text-align: center;
+}
+.history-overlay {
+  background-color: rgba(0, 0, 0, 0.5); 
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  border-radius: 10px;
+}
+.history-highlight h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+.history-highlight p {
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+.history-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #007d4f;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.history-btn:hover {
+  background-color: #005f3a;
+}
+
+
+/* Gallery Grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+/* Tourist Spot Card */
+.spot {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.spot:hover {
+  transform: scale(1.03);
+}
+
+/* Image Styling */
+.spot img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Spot Title */
+.spot h2 {
+  text-align: center;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #0077b6;
+}
+.festival-section {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.festival-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 1000px;
+  gap: 30px;
+}
+.festival-img {
+  width: 45%;
+  border-radius: 10px;
+}
+.festival-text{
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #2c5530;
+  border-right: 4px solid #2c5530;
+}
+.festival-text h2 {
+  color: #0077cc;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+}
+.festival-text p {
+  line-height: 1.6;
+  font-size: 1.1em;
+} 
+ 
+
+
+/* History Section Styles */
+.history {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #2c5530; 
+}
+.history h2 {
+  font-size: 2rem;
+  color: #2c5530; 
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #ddd;
+  font-weight: bold;
+}
+.history p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #1f1e1e;
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+.history p:last-of-type {
+  margin-bottom: 0; 
+}
+
+/* --- Spot Detail Page --- */
+.spot-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.spot-img{
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.spot-info{
+    background-color: #f9f9ff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #2c5530;
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.8;
+    color: #333;
+    font-size: 1.1em;
+    font-family: Arial, sans-serif;
+}
+.spot-info h2{
+   font-size: 1.8em;
+   color: #0077cc;
+   margin-bottom: 15px;
+   text-transform: uppercase;
+   letter-spacing: 1px;
+}
+.spot-info p{
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* Back Button */
+.back-btn{
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(to right, #0077cc, #00b3ff);
+    color: #ddd;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.back-btn:hover{
+    background: linear-gradient(to right, #005fa3, #0096db);
+    transform: scale(1.05)
+}
+
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #0077b6;
+  color: white;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+
+
+
+/* ========== Responsive Design  ========== */
+@media (max-width: 768px) {
+
+  /* Header */
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  .logo-img {
+    width: 100px;
+    margin-bottom: 10px;
+  }
+
+  /* Gallery Section */
+  .gallery {
+    grid-template-columns: 1fr; 
+    padding: 20px;
+  }
+
+  .spot img {
+    height: 180px;
+  }
+
+  .spot h2 {
+    font-size: 1rem;
+    padding: 10px;
+  }
+
+  /* Festival Section */
+  .festival-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .festival-img,
+  .festival-text {
+    width: 100%;
+  }
+
+  .festival-text h2 {
+    font-size: 1.5em;
+  }
+
+  .festival-text p {
+    font-size: 1em;
+    padding: 0 10px;
+  }
+
+  /* History Section */
+  .history {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+
+  .history h2 {
+    font-size: 1.6rem;
+  }
+
+  .history p {
+    font-size: 0.95rem;
+  }
+
+  /* Spot Detail Page */
+  .spot-img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .spot-info {
+    padding: 20px;
+    font-size: 1em;
+  }
+
+  .spot-info h2 {
+    font-size: 1.4em;
+  }
+
+  /* Back Button */
+  .back-btn {
+    font-size: 0.9em;
+    padding: 8px 20px;
+  }
+
+  /* Footer */
+  footer {
+    font-size: 0.8rem;
+    padding: 10px 0;
+  }
+}
